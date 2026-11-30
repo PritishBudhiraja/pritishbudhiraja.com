@@ -16,9 +16,9 @@ export const nowBuilding: Project = {
   title: "Epoch",
   context: "Personal · building",
   summary:
-    "A personal system for seasons of work — week planning, focus, and notes — on Hatch. Not public yet.",
+    "A personal workspace for intentional planning, deep focus and progress. The public page is the vision and engineering story — not a live product.",
   tags: ["In progress", "Hatch", "React 19", "Calendar"],
-  links: [],
+  links: [{ label: "Showcase", href: "https://epoch.pritishbudhiraja.com/" }],
 }
 
 export const featuredWork: Project = {
